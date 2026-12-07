@@ -1,8 +1,8 @@
-# test_proyecto_bootcamp
+# hamburger_app_flutter_bootcamp
 
 A new Flutter project.
 
-#  test_proyecto_bootcamp
+#  hamburger_app_flutter_bootcamp
 
 Aplicación móvil desarrollada en **Flutter** para el flujo completo de pedidos de comida a domicilio, estructurada bajo el patrón **MVVM (Model–View–ViewModel)**, gestión de estado reactivo con **MobX**, separación de fuentes de datos mediante el **Patrón Repositorio** y navegación centralizada a través de `AppRoutes`.
 
